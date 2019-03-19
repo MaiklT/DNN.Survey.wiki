@@ -62,6 +62,6 @@
     * DeleteSurveyResultData
     * GetSurveyResultData
 
-## Views
+## Views Surveys
 * Added Views
     * vSurveys_CsvExport
