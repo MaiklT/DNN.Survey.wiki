@@ -22,4 +22,3 @@ You can add a captcha at the end of the survey to avoid spammers.
 * Never
 ## Show closing date message
 Activate this option to display a message indicationg the closing date of the survey.  
-**NOTE:** This setting may be different if you add the same Survey module on different pages (TabModuleSetting).
